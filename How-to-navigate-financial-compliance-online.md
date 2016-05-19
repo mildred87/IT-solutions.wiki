@@ -15,6 +15,3 @@ Customer complaint tracking
 Some government agencies require that customer complaints are being tracked and monitored in specific ways to show they are being addressed properly. This is another area where an IT managed service provider can help by setting up the system that tracks customer complaints. It will also help your company to grow and ensure you are taking care of your customers in the most efficient way possible.
  
 IT news brought to you by intrinium. com
-
-
-https://intrinium.com/how-to-navigate-financial-compliance-online/
